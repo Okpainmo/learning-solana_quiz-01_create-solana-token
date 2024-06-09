@@ -4,8 +4,8 @@
   "description": "",
   "main": "main.ts",
   "scripts": {
-    "dev": "tsc --noEmit && tsx watch ./src/main.ts",
-    "build": "tsc"
+    "dev": "node init && tsc --noEmit && tsx watch ./src/main.ts",
+    "build": "node init && tsc"
   },
   "author": "Andrew James Okpainmo",
   "license": "None",
